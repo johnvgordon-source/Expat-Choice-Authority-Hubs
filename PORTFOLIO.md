@@ -1,29 +1,31 @@
 # John Gordon — 22-project portfolio map
 
-A coordinated portfolio of human-led, AI-enabled systems for publishing, commercial intelligence, community knowledge and accountable governance. Every project is labelled as founder-described practice, prototype or concept; synthetic demonstrations are not presented as live deployments.
+A coordinated portfolio of human-led, AI-enabled systems for publishing, commercial intelligence, community knowledge and accountable governance.
+
+**Current publication status:** ten linked projects are verified live. Twelve phase-two projects are prepared, validated and marked **publication pending** until their repositories exist. Synthetic demonstrations are not presented as live deployments.
 
 ## Human intelligence
 
-- [Conversational-Storytelling-Engine](https://github.com/johnvgordon-source/Conversational-Storytelling-Engine)
-- [Generational-Knowledge-Vault](https://github.com/johnvgordon-source/Generational-Knowledge-Vault)
-- [Expat-Choice-Community-Engine](https://github.com/johnvgordon-source/Expat-Choice-Community-Engine)
+- **Conversational-Storytelling-Engine** — prepared; publication pending
+- **Generational-Knowledge-Vault** — prepared; publication pending
+- **Expat-Choice-Community-Engine** — prepared; publication pending
 - [Expat-Journey-Architecture](https://github.com/johnvgordon-source/Expat-Journey-Architecture)
 - [AI-Editorial-Workflows](https://github.com/johnvgordon-source/AI-Editorial-Workflows)
 
 ## AI collaboration
 
-- [AI-Agent-Orchestration](https://github.com/johnvgordon-source/AI-Agent-Orchestration)
+- **AI-Agent-Orchestration** — prepared; publication pending
 - [Human-AI-Governance](https://github.com/johnvgordon-source/Human-AI-Governance)
-- [Continuous-Editorial-QA](https://github.com/johnvgordon-source/Continuous-Editorial-QA)
+- **Continuous-Editorial-QA** — prepared; publication pending
 - [Drupal-Publishing-Intelligence](https://github.com/johnvgordon-source/Drupal-Publishing-Intelligence)
-- [Semantic-Content-Migration](https://github.com/johnvgordon-source/Semantic-Content-Migration)
+- **Semantic-Content-Migration** — prepared; publication pending
 
 ## Commercial intelligence
 
-- [Authority-Hub-Commercialisation](https://github.com/johnvgordon-source/Authority-Hub-Commercialisation)
+- **Authority-Hub-Commercialisation** — prepared; publication pending
 - [Automated-Revenue-Workflows](https://github.com/johnvgordon-source/Automated-Revenue-Workflows)
-- [AI-Powered-Media-Kit](https://github.com/johnvgordon-source/AI-Powered-Media-Kit)
-- [Luxury-Choice-Awards](https://github.com/johnvgordon-source/Luxury-Choice-Awards)
+- **AI-Powered-Media-Kit** — prepared; publication pending
+- **Luxury-Choice-Awards** — prepared; publication pending
 - [AI-Visibility-Index](https://github.com/johnvgordon-source/AI-Visibility-Index)
 - [AI-Organic-Growth-Intelligence](https://github.com/johnvgordon-source/AI-Organic-Growth-Intelligence)
 
@@ -32,9 +34,9 @@ A coordinated portfolio of human-led, AI-enabled systems for publishing, commerc
 - [AuthorityOS](https://github.com/johnvgordon-source/AuthorityOS)
 - [Expat-Choice-Authority-Hubs](https://github.com/johnvgordon-source/Expat-Choice-Authority-Hubs)
 - [Answer-Engine-Optimisation](https://github.com/johnvgordon-source/Answer-Engine-Optimisation)
-- [Persona-Driven-Discovery](https://github.com/johnvgordon-source/Persona-Driven-Discovery)
-- [Digital-Footprint-Optimisation](https://github.com/johnvgordon-source/Digital-Footprint-Optimisation)
-- [Business-Knowledge-Due-Diligence](https://github.com/johnvgordon-source/Business-Knowledge-Due-Diligence)
+- **Persona-Driven-Discovery** — prepared; publication pending
+- **Digital-Footprint-Optimisation** — prepared; publication pending
+- **Business-Knowledge-Due-Diligence** — prepared; publication pending
 
 ## How the system connects
 
@@ -46,4 +48,3 @@ Human experience supplies the questions and judgement. Governance preserves evid
 - No secrets, customer information, private prompts or production configuration.
 - Claims distinguish concept, prototype, documented practice and verified production evidence.
 - External actions retain a named human owner.
-
