@@ -44,3 +44,7 @@ No credentials, customer records, private prompts, production configuration or p
 - [Authority Hub Partnerships](https://www.expatchoice.asia/lifestyle/news/authorityhubpartnerships)
 
 The linked public material is provided for context; this example is not evidence that the code runs on the live website.
+
+## Explore the complete portfolio
+
+[Explore John Gordon’s 22-project portfolio map ↗](PORTFOLIO.md)
